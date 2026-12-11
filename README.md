@@ -25,7 +25,7 @@ JavaScript (if applicable)
 
 ### Mobile View
 
-![Mobile View](screenshots/mobile.png)
+![Mobile View](screenshots/mobile.PNG)
 
 Screenshots of the application will be added here.
 
