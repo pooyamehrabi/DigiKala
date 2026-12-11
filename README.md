@@ -21,7 +21,7 @@ HTML5
 CSS3
 Bootstrap
 JavaScript (if applicable)
-📸 ## 📸 Screenshots
+📸 Screenshots
 
 ### Mobile View
 
