@@ -1,50 +1,46 @@
-DigiKala – E-commerce Website UI
+# DigiKala — E-commerce Website UI
 
-A responsive e-commerce website interface inspired by DigiKala, one of the well-known online shopping platforms.
+A responsive e-commerce frontend inspired by the shopping experience and visual patterns of large online retail platforms.
 
-This project was developed to demonstrate frontend development skills, responsive web design, and the implementation of modern e-commerce user interfaces.
+This project was built as a portfolio sample to demonstrate frontend layout development, product presentation, and responsive web design. It is an independent project and is not affiliated with or endorsed by DigiKala.
 
-🌐 Live Demo
+## Live Demo
 
-[View Live Website](https://pooyamehrabi.github.io/DigiKala/)
+[Open the live website](https://pooyamehrabi.github.io/DigiKala/)
 
-✨ Features
+## Highlights
 
-E-commerce homepage layout
-Product presentation sections
-Responsive page structure
-Modern shopping website interface
-Organized HTML and CSS structure
-🛠️ Technologies
+- E-commerce homepage layout
+- Product and shopping-focused content sections
+- Responsive page structure
+- Custom styling and layout components
+- Interactive frontend elements
 
-HTML5
-CSS3
-Bootstrap
-JavaScript (if applicable)
-📸 Screenshots
+## Technology Stack
 
-### Mobile View
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap
+- jQuery
 
-![Mobile View](screenshots/mobile.PNG)
+## Run Locally
 
-Screenshots of the application will be added here.
+1. Clone the repository:
 
-🚀 Getting Started
+   `git clone https://github.com/pooyamehrabi/DigiKala.git`
+2. Open the project folder.
+3. Open `index.html` in a modern browser.
 
-To run this project locally:
+No build step is required for the current static frontend.
 
-Clone the repository:
-git clone https://github.com/pooyamehrabi/DigiKala.git
+## Project Scope
 
-Open the project folder.
-Open index.html in your browser.
-🎯 Project Purpose
+This repository demonstrates frontend implementation only. It is not a complete e-commerce platform: it does not provide production shopping, payment processing, order management, or a connected backend.
 
-This project is a frontend portfolio sample created to demonstrate web interface development skills. It is not an official DigiKala product or a fully functional e-commerce platform.
+## Author
 
-👨‍💻 Developer
+**Pooya Mehrabi**
 
-Pooya Mehrabi
-
-GitHub: pooyamehrabi
-LinkedIn: Pooya Mehrabi
+- GitHub: [@pooyamehrabi](https://github.com/pooyamehrabi)
+- LinkedIn: [Pooya Mehrabi](https://www.linkedin.com/in/pooya-mehrabi)
