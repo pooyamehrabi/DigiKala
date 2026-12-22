@@ -24,6 +24,10 @@ This project was built as a portfolio sample to demonstrate frontend layout deve
 - Bootstrap
 - jQuery
 
+## Screenshot
+
+![DigiKala mobile view](screenshots/mobile.PNG)
+
 ## Run Locally
 
 1. Clone the repository:
